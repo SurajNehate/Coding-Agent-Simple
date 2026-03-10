@@ -1,0 +1,10 @@
+{
+  "dependencies": [
+    "."
+  ],
+  "graphs": {
+    "coding_agent": "src.core.agent.graph:create_graph"
+  },
+  "env": ".env",
+  "python_version": "3.12"
+}
